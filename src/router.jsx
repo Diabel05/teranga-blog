@@ -8,7 +8,7 @@ import Auteur from "./pages/Auteur.jsx";
 import Favoris from "./pages/Favoris.jsx";
 import Introuvable from "./pages/Introuvable.jsx";
 
-export const router = createBrowserRouter([
+const routes = [
   {
     Component: LayoutPrincipal,
     children: [
@@ -31,4 +31,8 @@ export const router = createBrowserRouter([
       { path: "*", Component: Introuvable },
     ],
   },
-]);
+];
+
+export const router = createBrowserRouter(routes, {
+  basename: import.meta.env.BASE_URL,
+});

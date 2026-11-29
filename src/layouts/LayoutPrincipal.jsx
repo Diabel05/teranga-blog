@@ -16,7 +16,7 @@ export default function LayoutPrincipal() {
     <>
       <header className="barre-nav">
         <Link to="/" className="logo-lien">
-          <img className="logo" src="/logo-teranga-blog.png" alt="Teranga Blog, retour à l'accueil" />
+          <img className="logo" src={`${import.meta.env.BASE_URL}logo-teranga-blog.png`} alt="Teranga Blog, retour à l'accueil" />
         </Link>
         <nav className="liens-nav">
           <NavLink to="/" end>Accueil</NavLink>
